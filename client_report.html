@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <header id="header">
+        <nav>
+            <a href="index.html">
+                <img id="logo" src="images/portalpage_logo.png" alt="">
+            </a>
+
+            <a id="nav_link" href="index.html">WWR</a>
+            <a id="nav_link" href="ice.html">In Class Exercises</a>
+            <a id="nav_link" href="">Final</a>
+            <a id="nav_link_last" href="about_me.html">About Me</a>
+        </nav>
+    </header>
+    
+    <div id="whole_title">
+        <h1 id="title">Portal Page</h1>
+        <div id="title_img_container"></div>
+    </div>
+
+    <button onclick="topFunction()" id="top_button" title="Go to top">Top</button>
+
+    <div id="client_letter">
+        <img id="client_img" src="images/rafting_dragon.png" alt="">
+        <h2>Client</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit tempora, aspernatur facere voluptas reprehenderit nisi molestiae totam! 
+            Vitae porro repellat vero provident, voluptatum dolorem placeat quod ratione error soluta ex! Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Earum necessitatibus voluptate deleniti dolore optio qui quod nisi commodi, fugiat, corrupti doloremque laudantium. 
+            Quis expedita, nisi autem ratione provident sit corporis testy testy test.
+        </p>
+        <a href="">Client link</a>
+
+        <h2>Lead Dev</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit tempora, aspernatur facere voluptas reprehenderit nisi molestiae totam! 
+            Vitae porro repellat vero provident, voluptatum dolorem placeat quod ratione error soluta ex! Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Earum necessitatibus voluptate deleniti dolore optio qui quod nisi commodi, fugiat, corrupti doloremque laudantium. 
+            Quis expedita, nisi autem ratione provident sit corporis testy testy test.
+        </p>
+        <a href="">Lead Dev link</a>
+
+        <h2>Junior Dev</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit tempora, aspernatur facere voluptas reprehenderit nisi molestiae totam! 
+            Vitae porro repellat vero provident, voluptatum dolorem placeat quod ratione error soluta ex! Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Earum necessitatibus voluptate deleniti dolore optio qui quod nisi commodi, fugiat, corrupti doloremque laudantium. 
+            Quis expedita, nisi autem ratione provident sit corporis testy testy test.
+        </p>
+        <a href="">Junior Dev link (Patten)</a>
+
+        <h2>Client</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit tempora, aspernatur facere voluptas reprehenderit nisi molestiae totam! 
+            Vitae porro repellat vero provident, voluptatum dolorem placeat quod ratione error soluta ex! Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Earum necessitatibus voluptate deleniti dolore optio qui quod nisi commodi, fugiat, corrupti doloremque laudantium. 
+            Quis expedita, nisi autem ratione provident sit corporis testy testy test.
+        </p>
+        <a href=""></a>
+    </div>
+
+    <footer>
+        <form action="">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name_">
+
+          <label for="number">Number</label>
+          <input type="text" id="number" name="number_">
+          
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email_">
+          
+          <input type="submit" value="Submit" id="submit">
+        </form>
+    </footer>
+</body>
+
+<script>
+// Get the button
+let mybutton = document.getElementById("myBtn");
+
+// When the user scrolls down 20px from the top of the document, show the button
+window.onscroll = function() {scrollFunction()};
+
+function scrollFunction() {
+  if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
+    mybutton.style.display = "block";
+  } else {
+    mybutton.style.display = "none";
+  }
+}
+
+// When the user clicks on the button, scroll to the top of the document
+function topFunction() {
+  document.body.scrollTop = 0;
+  document.documentElement.scrollTop = 0;
+}
+</script>
+</html>

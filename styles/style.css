@@ -175,6 +175,28 @@ nav {
     margin-right: 5px;
 }
 
+#client_letter h2 {
+    margin-bottom: 0;
+}
+
+#client_letter p {
+    margin: 0;
+    margin-bottom: 1em;
+}
+
+#client_letter a {
+    color: #067AC0;
+    font-family: 'Courier New', Verdana, Geneva, Tahoma, sans-serif;
+    text-decoration: none;
+    font-weight: bolder;
+    margin-bottom: 50px;
+}
+
+#client_letter a:hover {
+    text-decoration: underline;
+    color: #D90504;
+}
+
 #letter1_img {
     float: left;
     height: 390px;

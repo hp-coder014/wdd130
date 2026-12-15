@@ -64,18 +64,28 @@
         #main_inputs {
             display: grid;
             grid-template-rows: 1fr 1fr 1fr;
-            grid-template-columns: 10px 1fr 1fr 10px;
-            gap: 30px;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
         }
 
         #main_inputs label {
-            grid-column: 2/3;
+            margin-left: 20px;
+            grid-column: 1/2;
         }
 
         #main_inputs input {
-            width: 170px;
+            width: 180px;
             max-height: 18px;
-            grid-column: 3/4;
+            grid-column: 2/3;
+        }
+
+        #gender_question {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+        }
+
+        #gender_label {
+            grid-column: 1/2;
         }
     </style>
 
@@ -106,12 +116,12 @@
             <input type="email" id="email" name="email" required>
             </div>
 
-            <label>Gender:</label>
-            <div>
-                <input type="radio" id="male" name="gender" value="male" required>
-                <label for="male">Male</label>
-                <input type="radio" id="female" name="gender" value="female" required>
-                <label for="female">Female</label>
+            <div id="gender_question">
+                <label id="gender_label">Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female" required>
+                    <label for="female">Female</label>
             </div>
 
             <section>
@@ -128,6 +138,8 @@
                 <button type="submit">Submit</button>
             </section>
         </form>
+
+
     </div>
 
     <div id="output"></div>
